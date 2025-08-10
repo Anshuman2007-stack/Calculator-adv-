@@ -41,6 +41,10 @@ elif o==8:# We can use taylor's series for a^x expansion. But we have to use app
      if x>0:
           y=-1+(1+0.8685889638*(x-1))**0.5
           print(y)
+     else:
+        print("There is a mathematical error in the operation which you requested")
+
 else:
     print("You have entered a wrong command.")
 #Due to time constraint I could not complete trigonometric functions but will complete using taylor's series(using approximation.    
+
